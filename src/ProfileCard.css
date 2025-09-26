@@ -1,0 +1,39 @@
+.profile-card {
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  padding: 16px;
+  margin: 12px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+  background: #ffffff; 
+  color: blue; 
+}
+
+.profile-card h2 {
+  margin: 8px 0;
+  font-size: 18px;
+  color: #000; 
+}
+
+.profile-card p {
+  margin: 6px 0;
+  font-weight: bold;
+  color: #444;
+}
+
+.profile-card button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff; 
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.profile-card button:hover {
+  background-color: #0056b3;
+}
