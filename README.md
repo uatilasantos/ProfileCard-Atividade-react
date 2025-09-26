@@ -1,16 +1,55 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Atividade ProfileCard
 
-Currently, two official plugins are available:
+Atividade para criação de um ProfileCard em React.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### 📌 Como rodar o projeto
 
-## React Compiler
+```bash
+# Instalar dependências
+npm install
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Rodar o projeto em ambiente de desenvolvimento
+npm run dev
 
-## Expanding the ESLint configuration
+# Build para produção
+npm run build
+```
+___
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📦 Estrutura do Projeto
+
+```bash
+Profilecard/
+│── node_modules/           # Dependências do projeto
+│── public/                 # Arquivos estáticos públicos
+│
+│── src/                    # Código-fonte principal
+│   ├── assets/             # Arquivos e componentes do projeto
+│   │   ├── App.jsx         # Componente principal da aplicação
+│   │   ├── index.css       # Estilos globais
+│   │   ├── main.jsx        # Ponto de entrada da aplicação
+│   │   ├── ProfileCard.css # Estilos do componente ProfileCard
+│   │   └── ProfileCard.jsx # Componente ProfileCard
+│
+│── .gitignore              # Arquivos/pastas ignorados pelo Git
+│── eslint.config.js        # Configuração do ESLint
+│── index.html              # HTML principal da aplicação
+│── package-lock.json       # Controle de versões exatas das dependências
+│── package.json            # Configurações do projeto e dependências
+│── README.md               # Documentação do projeto
+│── vite.config.js          # Configuração do Vite
+```
+___
+
+🧑‍💻 Autores
+
+Ana Beatriz Silva Santos - RA: 2401228
+
+Luiz Otávio Santos Silva - RA: 2401300
+
+Murillo Rodrigues Santos Pereira - RA: 2400338
+
+Uatila dos Santos Silva - RA: 2400250
+
+Turma: ADS 4 AM
